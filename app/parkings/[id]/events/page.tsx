@@ -216,10 +216,14 @@ export default function EventsPage() {
             
             <div className="mt-8 rounded-2xl bg-black/20 p-6 backdrop-blur-sm">
               <div className="text-lg">
-                <span className="font-bold">料金:</span> 要相談
-                <span className="ml-2 text-white/80">（ご利用規模・期間により変動いたします）</span>
-              </div>
-            </div>
+                <div>
+                  <span className="font-bold">利用面積:</span> 1フロア約420㎡～（最大5フロアまで）
+                </div>
+                <div>
+                  <span className="font-bold">利用料金:</span> 1日120万円～（1日1フロア利用の場合）
+                </div>
+                <div className="mt-2 text-white/80">（ご利用規模・期間により変動いたします）</div>
+              </div>            </div>
           </div>
         </div>
       </div>
