@@ -45,6 +45,10 @@ export default function CompanyPage() {
               <dd className="text-gray-600">Arrow Parking Co., Ltd.</dd>
             </div>
             <div className="flex border-b border-gray-100 pb-4">
+  <dt className="w-32 flex-shrink-0 font-semibold text-gray-900">代表取締役</dt>
+  <dd className="text-gray-600">尾崎陽介</dd>
+</div>
+            <div className="flex border-b border-gray-100 pb-4">
               <dt className="w-32 flex-shrink-0 font-semibold text-gray-900">所在地</dt>
               <dd className="text-gray-600">
                 〒154-0041<br />
